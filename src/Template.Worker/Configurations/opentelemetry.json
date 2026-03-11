@@ -1,0 +1,12 @@
+{
+  "OpenTelemetrySettings": {
+    "ServiceName": "MfbAdminSync.Worker",
+    "ServiceVersion": "1.0.0",
+    "JaegerUrl": "",
+    "OtlpEndpoint": "http://localhost:8200",
+    "EnableTracing": true,
+    "EnableMetrics": true,
+    "EnableLogging": true,
+    "SamplingRatio": 1.0
+  }
+}

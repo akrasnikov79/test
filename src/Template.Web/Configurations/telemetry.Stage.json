@@ -1,0 +1,11 @@
+{
+  "OpenTelemetrySettings": {
+    "ServiceName": "MobileForBusiness",
+    "ServiceVersion": "1.0.0",
+    "JaegerUrl": "",
+    "OtlpEndpoint": "",
+    "EnableTracing": false,
+    "EnableMetrics": false,
+    "SamplingRatio": 1.0
+  }
+}

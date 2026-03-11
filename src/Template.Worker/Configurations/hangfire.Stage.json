@@ -1,0 +1,38 @@
+{
+  "HangfireSettings": {
+    "Route": "/jobs",
+    "Dashboard": {
+      "AppPath": "/",
+      "StatsPollingInterval": 2000,
+      "DashboardTitle": "Jobs"
+    },
+    "Server": {
+      "HeartbeatInterval": "00:00:30",
+      "Queues": [
+        "default",
+        "notdefault",
+        "daily"
+      ],
+      "SchedulePollingInterval": "00:00:15",
+      "ServerCheckInterval": "00:05:00",
+      "ServerName": null,
+      "ServerTimeout": "00:05:00",
+      "ShutdownTimeout": "00:00:15",
+      "WorkerCount": 3
+    },
+    "Configurations": {
+
+      "PostgresSync": {
+        "Schedule": "*/5 * * * *",
+        "Description": "Postgres data synchronization job runs every 5 minutes",
+        "TimeoutMinutes": 30,
+        "RetryAttempts": 2,
+        "Enabled": false
+      }
+    },
+    "Credentials": {
+      "User": "Admin",
+      "Password": "S3(r3tP@55w0rd"
+    }
+  }
+}

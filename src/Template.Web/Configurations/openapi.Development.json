@@ -1,0 +1,14 @@
+{
+  "SwaggerSettings": {
+    "Enable": true,
+    "Title": "template service",
+    "Version": "1.0.0",
+    "Description": "Description: template service",
+    "ContactName": "",
+    "ContactEmail": "admin@admin.com",
+    "ContactUrl": "",
+    "License": true,
+    "LicenseName": "",
+    "LicenseUrl": ""
+  }
+}

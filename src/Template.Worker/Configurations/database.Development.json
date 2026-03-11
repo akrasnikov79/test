@@ -1,0 +1,10 @@
+{
+  "DatabaseSettings": {
+    "DBProvider": "postgresql",
+    "ConnectionString": "Host=localhost;Port=5433;Database=user_management;Username=admin;Password=admin;Include Error Detail=true;"
+  },
+  "PostgresDatabaseSettings": {
+    "DBProvider": "postgresql",
+    "ConnectionString": "Host=localhost;Port=5433;Database=user_management;Username=admin;Password=admin;Include Error Detail=true;"
+  }
+}

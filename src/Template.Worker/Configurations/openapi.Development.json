@@ -1,0 +1,14 @@
+{
+  "SwaggerSettings": {
+    "Enable": true,
+    "Title": "User profile service",
+    "Version": "1.0.0",
+    "Description": "service for profile",
+    "ContactName": "",
+    "ContactEmail": "admin@gmail.com",
+    "ContactUrl": "https://www.linkedin.com/in/akrasnikov/",
+    "License": true,
+    "LicenseName": "",
+    "LicenseUrl": ""
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "LoggerSettings": {
+    "AppName": "Template service",
+    "ElasticSearchUrl": "http://localhost:9200",
+    "ElasticUsername": "elastic",
+    "ElasticPassword": "YourPassword",
+    "WriteToFile": true,
+    "StructuredConsoleLogging": false
+  }
+}

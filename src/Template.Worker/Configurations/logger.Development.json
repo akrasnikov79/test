@@ -1,0 +1,10 @@
+{
+  "LoggerSettings": {
+    "AppName": "Replication Oracle Service",
+    "ElasticSearchUrl": "localhost:9200",
+    "ElasticUsername": "elastic",
+    "ElasticPassword": "changeme",
+    "WriteToFile": true,
+    "StructuredConsoleLogging": true
+  }
+}

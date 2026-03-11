@@ -1,0 +1,7 @@
+{
+  "PostgresDatabaseSettings": {
+    "DBProvider": "postgresql",
+    "ConnectionString": "Host=localhost;Port=5432;Database=admin-dump;Username=admin;Password=admin;Include Error Detail=true;",
+    "UseDbContextFactory": false
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "CacheSettings": {
+    "UseDistributedCache": true,
+    "PreferRedis": true,
+    "ConnectionString": "localhost:6379",
+    "Expiration": 3600,
+    "ServiceName": "FusionCacheService"
+  }
+}

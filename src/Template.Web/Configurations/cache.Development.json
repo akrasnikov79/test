@@ -1,0 +1,7 @@
+{
+  "CacheSettings": {
+    "UseDistributedCache": false,
+    "PreferRedis": true,
+    "ConnectionString": "localhost:6379,abortConnect=False"
+  }
+}

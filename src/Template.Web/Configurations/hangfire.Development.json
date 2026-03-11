@@ -1,0 +1,49 @@
+{
+  "HangfireSettings": {
+    "Route": "/jobs",
+    "Dashboard": {
+      "AppPath": "/",
+      "StatsPollingInterval": 2000,
+      "DashboardTitle": "Jobs"
+    },
+    "Server": {
+      "HeartbeatInterval": "00:00:30",
+      "Queues": [
+        "default",
+        "notdefault",
+        "daily"
+      ],
+      "SchedulePollingInterval": "00:00:15",
+      "ServerCheckInterval": "00:05:00",
+      "ServerName": null,
+      "ServerTimeout": "00:05:00",
+      "ShutdownTimeout": "00:00:15",
+      "WorkerCount": 1
+    },
+    "Storage": {
+      "UseMemoryStorage": true,
+      "StorageProvider": "postgresql",
+      "ConnectionString": "Host=localhost;Port=5432;Database=Hangfire;Username=postgres;Password=postgres;Include Error Detail=true",
+      "Options": {
+        "CommandBatchMaxTimeout": "00:05:00",
+        "QueuePollInterval": "00:00:01",
+        "UseRecommendedIsolationLevel": true,
+        "SlidingInvisibilityTimeout": "00:05:00",
+        "DisableGlobalLocks": true
+      }
+    },
+    "Configurations": { 
+      "PostgresSync": {
+        "Schedule": "*/5 * * * *",
+        "Description": "Postgres data synchronization job runs every 5 minutes",
+        "TimeoutMinutes": 30,
+        "RetryAttempts": 2,
+        "Enabled": true
+      }
+    },
+    "Credentials": {
+      "User": "Admin",
+      "Password": "S3(r3tP@55w0rd"
+    }
+  }
+}
